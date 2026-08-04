@@ -19,7 +19,7 @@ const AllCompanies = () => {
       const token = localStorage.getItem('token');
 
       // Backend route structure ke according direct company endpoint:
-      const res = await axios.get(`https://uplift-career-backend.vercel.app/api/v1/company/get`, {
+      const res = await axios.get(`${ADMIN_API_END_POINT}/companies`, {
         headers: { Authorization: `Bearer ${token}` },
         withCredentials: true,
       });
