@@ -21,8 +21,8 @@ const AllCourses = () => {
         withCredentials: true,
       });
 
-      console.log('Courses API Response:', res.data); // Debug response in F12 console
-
+      console.log('Courses API Response:', res.data);
+      
       if (res.data?.success) {
         // Safe key extractors for various backend response formats
         const courseData =

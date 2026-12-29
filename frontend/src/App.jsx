@@ -38,11 +38,11 @@ import AllUsers from './pages/admin/AllUsers';
 import AllJobs from './pages/admin/AllJobs';
 import AllCompanies from './pages/admin/AllCompanies';
 import AllCourses from './pages/admin/AllCourses';
-import Revenue from './pages/admin/Revenue';
+import Revenue from './pages/admin/AdminRevenue';
 import Settings from './pages/admin/Settings';
 axios.defaults.withCredentials = true;
 
-// Public Route — Login ho toh redirect
+
 const PublicRoute = ({ children }) => {
   const { user } = useSelector((store) => store.auth);
   if (user) {
@@ -132,7 +132,7 @@ function App() {
         <Route path='/admin/jobs' element={<AdminRoute><AllJobs /></AdminRoute>} />
         <Route path='/admin/companies' element={<AdminRoute><AllCompanies /></AdminRoute>} />
         <Route path='/admin/courses' element={<AdminRoute><AllCourses /></AdminRoute>} />
-        <Route path='/admin/recruiters' element={<AdminRoute><Revenue /></AdminRoute>} />
+          <Route path='/admin/revenue' element={<AdminRoute><Revenue /></AdminRoute>} />
         <Route path='/admin/settings' element={<AdminRoute><Settings /></AdminRoute>} />
       </Routes>
     </BrowserRouter>

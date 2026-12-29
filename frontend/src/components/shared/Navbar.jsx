@@ -13,7 +13,7 @@ import { setUser } from '@/redux/authSlice';
 import logo from '../../assets/logo.svg';
 
 const Navbar = () => {
-  // 1️⃣ SAARE HOOKS TOP PAR DECLARE HOONGE
+
   const { user } = useSelector(store => store.auth);
   const { unreadCount } = useSelector((store) => store.notification);
   const dispatch = useDispatch();
@@ -35,7 +35,7 @@ const Navbar = () => {
     return () => document.removeEventListener('mousedown', handleClickOutside);
   }, []);
 
-  // 2️⃣ SAARE HOOKS KE BAAD EARLY RETURN CONDITION AAYEGI
+  // 2️SAARE HOOKS KE BAAD EARLY RETURN CONDITION AAYEGI
   if (location.pathname === "/admin/login") {
     return null;
   }
@@ -95,7 +95,7 @@ const Navbar = () => {
         { path: '/admin/jobs', label: 'Jobs', icon: Briefcase },
         { path: '/admin/companies', label: 'Companies', icon: Building2 },
         { path: '/admin/courses', label: 'Courses', icon: GraduationCap },
-        { path: '/admin/recruiters', label: 'Recruiters', icon: User2 },
+        { path: '/admin/revenue', label: 'Revenue', icon: User2 },
         { path: '/admin/settings', label: 'Settings', icon: Settings },
       ];
     }

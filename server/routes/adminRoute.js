@@ -1,16 +1,6 @@
 import express from "express";
-import {
-  adminLogin,
-  getAdminStats,
-  getAllUsers,
-  banUser,
-  getAllJobsAdmin,
-  deleteJobAdmin,
-  getAllCoursesAdmin,
-  getRevenue,
-  getAllCompaniesAdmin,
-  deleteCompanyAdmin,  
-} from "../controllers/adminController.js";
+import {adminLogin,getAdminStats,getAllUsers,banUser,getAllJobsAdmin,deleteJobAdmin,
+  getAllCoursesAdmin,getRevenue,getAllCompaniesAdmin,deleteCompanyAdmin,  } from "../controllers/adminController.js";
 import isAdmin from "../middlewares/isAdmin.js";
 
 const router = express.Router();
